@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">VERLYN</string>
+    <string name="brand_parent">SHINKEN AUDIO</string>
+    <string name="app_version_label">VERLYN 0.5.0</string>
+    <string name="tagline">Hear Beyond Limits</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_audio">Audio</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_device">Device</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="notification_channel_monitor_name">Headphone Monitor</string>
+    <string name="notification_channel_monitor_desc">Keeps VERLYN connection and audio session monitoring active when enabled.</string>
+    <string name="notification_channel_battery_name">Battery Alerts</string>
+    <string name="notification_channel_battery_desc">Notifies when headset-reported battery falls below your chosen threshold.</string>
+    <string name="notification_monitor_title">VERLYN Monitor Active</string>
+    <string name="notification_monitor_disconnected">Listening for headphone connection</string>
+    <string name="notification_listener_label">VERLYN Media Integration</string>
+
+    <string name="cd_headphone_render">Interactive JBL Tune 770NC studio view. Drag horizontally to tilt, or tap earcup hotspots.</string>
+    <string name="cd_left_earcup_hotspot">Inspect left earcup charging port and wired jack</string>
+    <string name="cd_right_earcup_hotspot">Inspect right earcup physical button mappings</string>
+</resources>

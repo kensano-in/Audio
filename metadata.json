@@ -1,0 +1,6 @@
+{
+  "name": "VERLYN",
+  "description": "Premium OLED headphone companion for JBL Tune 770NC with 10-band DynamicsProcessing EQ, BLE GATT hardware inspector, media controls, and battery intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
