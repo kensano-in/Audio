@@ -46,11 +46,30 @@ jobs:
           test -d "$ANDROID_HOME/platforms/android-37.0"
           test -d "$ANDROID_HOME/build-tools/36.0.0"
 
+      - name: Generate ephemeral debug signing keystore
+        run: |
+          keytool -genkeypair -v \
+            -keystore "$GITHUB_WORKSPACE/debug.keystore" \
+            -storetype JKS \
+            -storepass android \
+            -alias androiddebugkey \
+            -keypass android \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+          test -s "$GITHUB_WORKSPACE/debug.keystore"
+
       - name: Make Gradle wrapper executable
         run: chmod +x ./gradlew
 
       - name: Build VERLYN debug APK
         run: ./gradlew --no-daemon clean assembleDebug
+
+      - name: Verify APK output
+        run: |
+          test -s app/build/outputs/apk/debug/app-debug.apk
+          ls -lh app/build/outputs/apk/debug/app-debug.apk
 
       - name: Upload installable debug APK
         uses: actions/upload-artifact@v4
